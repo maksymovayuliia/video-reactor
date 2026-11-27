@@ -1,0 +1,12 @@
+{
+  "name": "juliareactor",
+  "owner": { "name": "Yulia Maksymova", "url": "https://juliareactor.com" },
+  "metadata": { "description": "Video Reactor: Claude edits talking-head videos on your own machine with ffmpeg and whisper" },
+  "plugins": [
+    {
+      "name": "video-reactor",
+      "source": "./plugins/video-reactor",
+      "description": "Talking-head video editing with Claude: cuts pauses, slips, doubles and \"umm\" by sound, frame-exact click-free seams verified by re-transcription, voice levelling to -14 LUFS, synthesized music bed, captions, contact sheets. Vertical reels, several reels from one take, YouTube, screen demos."
+    }
+  ]
+}

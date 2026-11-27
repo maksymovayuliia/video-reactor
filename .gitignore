@@ -1,0 +1,11 @@
+.work/
+.venv/
+.env
+*.mp4
+*.mov
+*.wav
+Готове/
+Сирі відео/
+__pycache__/
+*.pyc
+.DS_Store
