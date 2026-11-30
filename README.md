@@ -81,7 +81,7 @@ plugins/video-reactor/skills/video-reactor/
   scripts/               скрипты конвейера (Python + ffmpeg)
   templates/style.md     шаблон стиль-гайда
   examples/style_yulia.md мой настоящий стиль-гайд как пример
-  references/traps.md    38 ловушек: симптом, причина, решение
+  references/traps.md    39 ловушек: симптом, причина, решение
   references/formats.md  форматы и чек-лист публикации на YouTube
 ```
 
@@ -96,6 +96,7 @@ plugins/video-reactor/skills/video-reactor/
 | `render.py` | один проход ffmpeg: нарезка, ускорение, кадр 9:16 или 16:9, цвет |
 | `seams.py` | повторное распознавание каждой склейки и флаги |
 | `levels.py` | график уровней с границами слов для спорных мест |
+| `sync.py` | отдельный чистый звук (петличка, диктофон) вместо звука камеры |
 | `level.py` | выравнивание голоса и -14 LUFS |
 | `bed.py` | синтез музыки и звуков, сведение под голос |
 | `captions.py` | .srt, .ass и вшивание титров |

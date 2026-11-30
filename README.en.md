@@ -20,6 +20,7 @@ reference notes are in Russian; the scripts and their `--help` are in English.
 - **Frame-exact, click-free seams:** keeps snapped to the frame grid, audio cut at 1 ms, a 6 ms dip at every
   seam, and the webcam audio/video start offset (often ~0.2 s) applied.
 - **Every seam re-transcribed** in a short window; a seam is flagged when an edge word is missing or doubled.
+- **Separate clean voice** (lavalier, recorder) synced to the camera by cross-correlation, clock drift checked.
 - **Voice levelling** and two-pass loudness normalisation to -14 LUFS.
 - **Synthesized music bed and sound effects** (no samples, no licences), colour options as stills before
   rendering, .srt and burned-in captions, freeze frame, YouTube end screen, contact sheet and a final
